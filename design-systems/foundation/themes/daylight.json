@@ -1,0 +1,22 @@
+{
+  "name": "daylight",
+  "label": "Daylight",
+  "mood": "Clear and calm. Cool whites with a deep teal accent.",
+  "scheme": "light",
+  "colors": {
+    "bg": "{slate.0}",
+    "surface": "{slate.50}",
+    "surface-raised": "{slate.0}",
+    "text": "{slate.900}",
+    "text-muted": "{slate.600}",
+    "border": "{slate.200}",
+    "border-strong": "{slate.500}",
+    "accent": "{teal.700}",
+    "accent-hover": "{teal.800}",
+    "on-accent": "{slate.0}",
+    "focus": "{teal.700}",
+    "success": "{status.green}",
+    "warning": "{status.amber}",
+    "danger": "{status.red}"
+  }
+}

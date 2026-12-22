@@ -1,0 +1,93 @@
+{
+  "name": "foundation",
+  "description": "Neutral starting point: cool grays, one confident accent, a compact type scale and quiet motion. Copy it and make it specific to the client.",
+  "principles": [
+    "One accent. It marks the main action and the current state, nothing else.",
+    "Hierarchy comes from size, weight and space before color.",
+    "Motion explains a change. It never decorates."
+  ],
+  "defaultTheme": "daylight",
+  "darkTheme": "midnight",
+  "palette": {
+    "slate": {
+      "0": "#ffffff",
+      "50": "#f6f8f9",
+      "100": "#ebeff1",
+      "200": "#d5dcdf",
+      "400": "#93a0a7",
+      "500": "#6b7a82",
+      "600": "#516069",
+      "700": "#37444b",
+      "800": "#212c32",
+      "900": "#151d21",
+      "950": "#0d1316"
+    },
+    "teal": { "300": "#6fd3c4", "200": "#a0e5da", "700": "#0b6b60", "800": "#07524a" },
+    "forest": { "50": "#f1f5ef", "100": "#e2eadf", "200": "#c9d6c4", "500": "#5f7a5a", "700": "#38543a", "900": "#1a2a1d" },
+    "rust": { "600": "#b23f14", "700": "#8f310e" },
+    "signal": { "yellow": "#ffd60a", "yellow-soft": "#ffe45c" },
+    "status": {
+      "green": "#1a6e3c",
+      "green-light": "#6fd693",
+      "amber": "#8a5200",
+      "amber-light": "#f0b95a",
+      "red": "#b3261e",
+      "red-light": "#ff9b91"
+    }
+  },
+  "scales": {
+    "space": {
+      "1": "0.25rem", "2": "0.5rem", "3": "0.75rem", "4": "1rem", "6": "1.5rem",
+      "8": "2rem", "12": "3rem", "16": "4rem", "24": "6rem", "32": "8rem"
+    },
+    "radius": { "sm": "4px", "md": "8px", "lg": "14px", "full": "999px" },
+    "font": {
+      "display": "'Familjen Grotesk', 'Helvetica Neue', Arial, sans-serif",
+      "body": "'Public Sans', 'Helvetica Neue', Arial, sans-serif",
+      "mono": "ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
+    },
+    "text": {
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.1875rem",
+      "xl": "1.5rem",
+      "2xl": "2rem",
+      "3xl": "clamp(2.25rem, 1.6rem + 2.6vw, 3.25rem)",
+      "4xl": "clamp(2.75rem, 1.6rem + 4.8vw, 5rem)"
+    },
+    "leading": { "tight": 1.08, "heading": 1.2, "body": 1.55 },
+    "weight": { "regular": 400, "medium": 500, "bold": 700 },
+    "shadow": {
+      "sm": "0 1px 2px rgb(13 19 22 / 0.08)",
+      "md": "0 4px 16px rgb(13 19 22 / 0.10)",
+      "lg": "0 16px 40px rgb(13 19 22 / 0.16)"
+    },
+    "duration": { "press": "120ms", "fast": "160ms", "base": "220ms", "slow": "300ms" },
+    "ease": {
+      "out": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "in-out": "cubic-bezier(0.77, 0, 0.175, 1)"
+    },
+    "container": { "prose": "68ch", "page": "1200px", "wide": "1440px" }
+  },
+  "components": {
+    "Button": "One primary per view. Label is a verb and an object. At least 44px tall. Scales to 0.97 on press over `press` with `ease-out`. States: default, hover, focus-visible, active, disabled, loading.",
+    "Link": "Underlined in running text. Navigation links show the current page with weight, not color alone.",
+    "Input": "Visible label above the field, `border-strong` outline, error text under its own field. Never use the placeholder as the label.",
+    "Card": "Only when the whole block is one object or one link. `surface-raised` with a `border` line. No card inside a card.",
+    "Dialog": "Traps focus, closes on Escape, returns focus to its trigger. Enters from scale 0.96 and opacity 0 over `base`.",
+    "Menu": "Opens from its trigger (`transform-origin` at the trigger). Full keyboard support.",
+    "Empty state": "Says what goes here and gives the one action that fills it."
+  },
+  "do": [
+    "Use tokens for every color, size, radius, shadow, duration and easing.",
+    "Design the empty, loading, error and overflow states with the normal state.",
+    "Keep body text between 45 and 75 characters a line."
+  ],
+  "dont": [
+    "Purple gradients, glow, glass panels or gradient text.",
+    "A row of three identical icon cards as the default section.",
+    "Uppercase micro-labels above every heading.",
+    "Bounce or elastic easing, or motion on actions people repeat all day.",
+    "Invented testimonials, logos, metrics or awards."
+  ]
+}

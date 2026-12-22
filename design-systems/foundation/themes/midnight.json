@@ -1,0 +1,22 @@
+{
+  "name": "midnight",
+  "label": "Midnight",
+  "mood": "Focused and quiet. Near-black slate with a light teal accent.",
+  "scheme": "dark",
+  "colors": {
+    "bg": "{slate.950}",
+    "surface": "{slate.900}",
+    "surface-raised": "{slate.800}",
+    "text": "{slate.100}",
+    "text-muted": "{slate.400}",
+    "border": "{slate.700}",
+    "border-strong": "{slate.500}",
+    "accent": "{teal.300}",
+    "accent-hover": "{teal.200}",
+    "on-accent": "{slate.950}",
+    "focus": "{teal.300}",
+    "success": "{status.green-light}",
+    "warning": "{status.amber-light}",
+    "danger": "{status.red-light}"
+  }
+}

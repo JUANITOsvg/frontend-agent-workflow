@@ -1,0 +1,23 @@
+{
+  "name": "signal",
+  "label": "Signal",
+  "mood": "Loud and direct. Black, white and one yellow, with square corners.",
+  "scheme": "dark",
+  "colors": {
+    "bg": "#000000",
+    "surface": "#121212",
+    "surface-raised": "#1c1c1c",
+    "text": "#ffffff",
+    "text-muted": "#bdbdbd",
+    "border": "#3a3a3a",
+    "border-strong": "#8c8c8c",
+    "accent": "{signal.yellow}",
+    "accent-hover": "{signal.yellow-soft}",
+    "on-accent": "#000000",
+    "focus": "{signal.yellow}",
+    "success": "{status.green-light}",
+    "warning": "{status.amber-light}",
+    "danger": "{status.red-light}"
+  },
+  "overrides": { "radius.sm": "0px", "radius.md": "0px", "radius.lg": "0px" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "frontend-agent-workflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hub-and-spoke agents that build or improve webapps from an interviewed spec and a themed design system",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}
