@@ -1,0 +1,24 @@
+# Client work stays local. Each project has its own git history.
+projects/*
+!projects/README.md
+
+# Source material that is not ours to redistribute
+*.pdf
+
+# Optional photo library, fetched by scripts/setup.sh --photos
+.claude/skills/design-taste-frontend/assets/photos/img/
+
+# Engines and artifacts the skills create at runtime
+.claude/skills/impeccable/scripts/bin/
+.impeccable/
+.taste-skill/
+.playwright-mcp/
+/previews/
+node_modules/
+
+# Local overrides
+.claude/settings.local.json
+
+.DS_Store
+.idea/
+.vscode/
