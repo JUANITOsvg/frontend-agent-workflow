@@ -1,0 +1,17 @@
+{
+  "env": {
+    "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/spec.mjs *)",
+      "Bash(node scripts/ds.mjs *)",
+      "Bash(npm test)"
+    ]
+  }
+}
